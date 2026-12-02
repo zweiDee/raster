@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raster · Test</title>
+<link rel="stylesheet" href="../dist/raster.min.css">
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#F8F8F7;color:#0B0B0B}
+  .nav{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#F8F8F7}
+  .nav.is-scrolled{background:rgba(255,255,255,.85);backdrop-filter:blur(20px)}
+  .btn{background:#0B0B0B;color:#fff;border-radius:999px;padding:12px 20px;text-decoration:none}
+  section{padding:120px 40px}
+  .hero{height:70vh}
+  .card{background:#fff;padding:40px;margin-bottom:12px}
+  .faq-item{border-bottom:1px solid #C8C7C5;padding:20px 0}
+  .faq-q{display:flex;justify-content:space-between;font-weight:600;font-size:22px}
+  .faq-a{color:#7D7A78}
+  .slide{height:300px;background:#C8C7C5}
+  .names a{display:block;color:#C8C7C5;text-decoration:none;font-weight:600;font-size:22px}
+  .names a.is-active{color:#0B0B0B}
+</style>
+</head>
+<body data-raster-smooth>
+<nav class="nav" data-raster="nav" data-raster-after="#hero">
+  <strong>Studio Zweidee</strong>
+  <a class="btn" href="#check" data-raster-compact-only>Check buchen</a>
+</nav>
+<section id="hero" class="hero"><h1 data-raster="reveal">Deine Marke löst Vertrauen aus.</h1><a href="#faq">Zu den Fragen ↓</a></section>
+<section>
+  <div data-raster-stagger="0.12">
+    <div class="card" data-raster="reveal">Eins</div>
+    <div class="card" data-raster="reveal">Zwei</div>
+    <div class="card" data-raster="reveal">Drei</div>
+  </div>
+</section>
+<section data-raster="slider">
+  <h2 data-raster-count></h2>
+  <div class="slide" data-raster-slide>Eco Power Vision</div>
+  <div class="slide" data-raster-slide>Bugxit</div>
+  <div class="slide" data-raster-slide>Auderset Fischer</div>
+  <div class="slide" data-raster-slide>CF Schweiz</div>
+  <div class="names">
+    <a href="#" data-raster-slide-link>Eco Power Vision</a>
+    <a href="#" data-raster-slide-link>Bugxit</a>
+    <a href="#" data-raster-slide-link>Auderset Fischer</a>
+    <a href="#" data-raster-slide-link>CF Schweiz</a>
+  </div>
+</section>
+<section id="faq" data-raster-group>
+  <div class="faq-item" data-raster="toggle" data-raster-open>
+    <div class="faq-q" data-raster-trigger>Für wen ist Studio Zweidee? <span data-raster-icon>+</span></div>
+    <div class="faq-a" data-raster-content><p>Für Inhaber spezialisierter Schweizer KMU.</p></div>
+  </div>
+  <div class="faq-item" data-raster="toggle">
+    <div class="faq-q" data-raster-trigger>Was kostet es? <span data-raster-icon>+</span></div>
+    <div class="faq-a" data-raster-content><p>Ein Logo gibt es ab CHF 3’500.</p></div>
+  </div>
+</section>
+<section id="check" style="height:80vh">Check</section>
+<script src="../dist/raster.min.js"></script>
+</body>
+</html>

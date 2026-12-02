@@ -1,0 +1,14 @@
+{
+  "name": "raster",
+  "version": "0.1.0",
+  "description": "Webflow-Framework von Studio Zweidee",
+  "main": "dist/raster.min.js",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "author": "Studio Zweidee",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.24.2"
+  }
+}
